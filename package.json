@@ -1,0 +1,11 @@
+{
+  "name": "sootbound-exile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "スチームパンク世界のドット絵ハクスラ。ビルド不要の静的 WebApp",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test"
+  }
+}
